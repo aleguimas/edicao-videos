@@ -269,3 +269,28 @@ export const SeloMarca: React.FC<{ tema?: Tema; opacidade?: number }> = ({ tema 
     </AbsoluteFill>
   );
 };
+
+// ── Logo fixa (assinatura do vídeo inteiro) ──────────────────────────────────
+// Símbolo + "inovahub" pequenos, centralizados na parte de baixo do 9:16
+// (logo acima da área da legenda das redes). No 16:9 fica no canto inferior direito.
+export const LogoFixa: React.FC<{ tema?: Tema; opacidade?: number }> = ({ tema = "escuro", opacidade = 0.95 }) => {
+  const f = useCurrentFrame();
+  const { width, height, fps } = useVideoConfig();
+  const vertical = height > width;
+  const p = spring({ frame: f, fps, config: { damping: 200 } });
+  return (
+    <AbsoluteFill
+      style={{
+        justifyContent: "flex-end",
+        alignItems: vertical ? "center" : "flex-end",
+        padding: vertical ? "0 0 200px" : "0 56px 44px 0",
+        opacity: opacidade * p,
+        pointerEvents: "none",
+      }}
+    >
+      <div style={{ filter: "drop-shadow(0 4px 16px rgba(0,0,0,0.55))" }}>
+        <LogoAnimada largura={vertical ? 190 : 170} tema={tema} semCidade estatica />
+      </div>
+    </AbsoluteFill>
+  );
+};

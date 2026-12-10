@@ -18,13 +18,15 @@ from edge_tts import communicate as _comunicacao
 # Forçamos pt-BR no SSML. LINGUA_SSML só existe para o teste de sotaque (scripts/validar-sotaque).
 LINGUA = os.environ.get("LINGUA_SSML", "pt-BR")
 VOZ_DA_ANA = "pt-BR-ThalitaMultilingualNeural"
+# Voz do Guimas (avatar em "curso edicao/guimas-avatar"), escolhida em 04/12/2026:
+# roteiro com "voz": "pt-BR-AntonioNeural", "velocidade": "+6%", "tom": "+2Hz".
 MARCA_AGENTIC = re.compile(r"\bAg[eê]ntic,?\s+Office\b", re.IGNORECASE)
 _mkssml = _comunicacao.mkssml
 _comunicacao.mkssml = lambda tc, texto: _mkssml(tc, texto).replace("xml:lang='en-US'", f"xml:lang='{LINGUA}'")
 
 
-async def gerar(texto, voz, velocidade, destino):
-    c = edge_tts.Communicate(texto, voz, rate=velocidade, boundary="WordBoundary")
+async def gerar(texto, voz, velocidade, tom, destino):
+    c = edge_tts.Communicate(texto, voz, rate=velocidade, pitch=tom, boundary="WordBoundary")
     palavras = []
     with open(destino, "wb") as f:
         async for ch in c.stream():
@@ -54,6 +56,7 @@ def main():
         arq = os.path.join(pasta, f"{fala['id']}.mp3")
         texto = fala["texto"]
         voz = fala.get("voz", cfg["voz"])
+        tom = fala.get("tom", cfg.get("tom", "+0Hz"))  # "tom" é opcional no roteiro
         texto_sintese = MARCA_AGENTIC.sub("Agêntic, Office", texto) if voz == VOZ_DA_ANA else texto
         ant = antigo.get(fala["id"])
         if (
@@ -62,13 +65,14 @@ def main():
             and ant.get("texto_sintese", texto) == texto_sintese
             and ant.get("lingua") == LINGUA
             and ant.get("voz") == fala.get("voz")
+            and ant.get("tom", "+0Hz") == tom
             and os.path.exists(arq)
         ):
             novo[fala["id"]] = ant
             continue
         for tentativa in range(6):  # o serviço às vezes devolve vazio
             try:
-                palavras = asyncio.run(gerar(texto_sintese, voz, fala.get("velocidade", cfg["velocidade"]), arq))
+                palavras = asyncio.run(gerar(texto_sintese, voz, fala.get("velocidade", cfg["velocidade"]), tom, arq))
                 break
             except edge_tts.exceptions.NoAudioReceived:
                 if tentativa == 5:
@@ -83,6 +87,7 @@ def main():
             **({"texto_sintese": texto_sintese} if texto_sintese != texto else {}),
             "lingua": LINGUA,
             **({"voz": fala["voz"]} if "voz" in fala else {}),
+            **({"tom": tom} if tom != "+0Hz" else {}),
             "dur": round(duracao(arq), 3),
             "palavras": palavras,
         }

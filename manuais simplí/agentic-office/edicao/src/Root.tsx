@@ -1,4 +1,5 @@
 import { Composition, Still } from "remotion";
+import { CapaEconomiaDia, DURACAO_ECONOMIA_DIA, EconomiaDia } from "./economia/EconomiaDia";
 import { CapaDecisao, CapaDecisaoInsta } from "./decisao/Capa";
 import { CORTES_DECISAO } from "./decisao/Cortes";
 import { Decisao, DecisaoPiloto, DURACAO_DECISAO, DURACAO_DECISAO_PILOTO } from "./decisao/Decisao";
@@ -8,7 +9,9 @@ import { CapaApresentacao } from "./apresentacao/CapaApresentacao";
 import { CapaCorte1, Corte1, DURACAO_CORTE1 } from "./cortes/Corte1";
 import { CORTES } from "./cortes/Cortes";
 import { ApresentacaoCrm, DURACAO_CRM } from "./crm/Apresentacao";
+import { DURACAO_PROSPECCAO, ProspeccaoCrm } from "./prospeccao/Video";
 import { CapaCrm } from "./crm/CapaCrm";
+import { CapaProspeccao } from "./prospeccao/Capa";
 import { AnuncioCrm, DURACAO_ANUNCIO_CRM } from "./crm/Anuncio";
 import { AnuncioVerticalCrm, BumperCrm, DURACAO_ANUNCIO_V_CRM, DURACAO_BUMPER_CRM } from "./crm/AnunciosCurtos";
 import { LARGURA_CRM, ALTURA_CRM } from "./crm/Kit";
@@ -32,8 +35,11 @@ import { ContasVerba, DURACAO_CONTAS_VERBA } from "./verbas/ContasVerba";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="ProspeccaoCrm" component={ProspeccaoCrm} durationInFrames={DURACAO_PROSPECCAO} fps={30} width={1920} height={1080} />
       <Composition id="ApresentacaoCrm" component={ApresentacaoCrm} durationInFrames={DURACAO_CRM} fps={30} width={1920} height={1080} />
       <Composition id="AnuncioCrm" component={AnuncioCrm} durationInFrames={DURACAO_ANUNCIO_CRM} fps={30} width={1920} height={1080} />
+      <Composition id="EconomiaDia" component={EconomiaDia} durationInFrames={DURACAO_ECONOMIA_DIA} fps={30} width={1080} height={1920} />
+      <Still id="CapaEconomiaDia" component={CapaEconomiaDia} width={1080} height={1920} />
       <Composition id="AnuncioVerticalCrm" component={AnuncioVerticalCrm} durationInFrames={DURACAO_ANUNCIO_V_CRM} fps={30} width={1080} height={1920} />
       <Composition id="CorteBastaoCrm" component={CorteBastaoCrm} durationInFrames={DURACAO_BASTAO_CRM} fps={30} width={1080} height={1920} />
       <Still id="CapaBastaoCrm" component={CapaBastaoCrm} width={1080} height={1920} />
@@ -45,6 +51,7 @@ export const RemotionRoot: React.FC = () => {
         <Still key={c.n} id={`CapaCorteCrm${c.n}`} component={c.Capa} width={1080} height={1920} />
       ))}
       <Still id="CapaCrm" component={CapaCrm} width={1920} height={1080} />
+      <Still id="CapaProspeccao" component={CapaProspeccao} width={1920} height={1080} />
       <Still id="CrmAgenteIA" component={TelaAgenteIA} width={LARGURA_CRM} height={ALTURA_CRM} />
       <Still id="CrmChat" component={TelaChatNoite} width={LARGURA_CRM} height={ALTURA_CRM} />
       <Still id="CrmFaq" component={TelaFaq} width={LARGURA_CRM} height={ALTURA_CRM} />

@@ -1,0 +1,32 @@
+{
+ "voz": "pt-BR-ThalitaMultilingualNeural",
+ "velocidade": "+6%",
+ "observacao": "Vídeo 9:16 para redes: economia da Simplí no Agentic Office em 04/12/2026 (dashboard do mês atual). Números lidos dos vídeos em manuais simplí/dia/.",
+ "falas": [
+  {
+   "id": "ed-1",
+   "texto": "Hoje é quatro de dezembro. O mês mal começou, e a Simplí já economizou cinquenta horas de trabalho."
+  },
+  {
+   "id": "ed-2",
+   "texto": "Foram quarenta tarefas concluídas pelos agentes do Agentic Office."
+  },
+  {
+   "id": "ed-3",
+   "texto": "Os agentes trabalharam uma hora e catorze minutos. Uma pessoa levaria quase cinquenta e duas horas."
+  },
+  {
+   "id": "ed-4",
+   "texto": "Noventa e oito por cento de economia sobre o tempo humano. Mais de quarenta vezes mais produtivo."
+  },
+  {
+   "id": "ed-5",
+   "texto": "São mil seiscentos e oitenta e um reais economizados. Em só quatro dias."
+  },
+  {
+   "id": "ed-6",
+   "texto": "Agora imagina o mês inteiro. E imagina isso acontecendo na sua empresa, com o Agentic Office, da Simplí."
+  }
+ ],
+ "grafias": {}
+}

@@ -54,3 +54,11 @@ manuais simplí/**/public/trilha.mp3
 
 # Curso (roteiros, oferta e gravações): fica só na máquina — o repositório é público
 curso edicao/
+
+# Ambiente Python da voz (edge-tts)
+**/.venv/
+
+# SB Plast: transcrições do treinamento/tour do cliente ficam só na máquina; quadros amostrados e logs são regeráveis
+sb plast/transcricao/
+**/quadros/
+**/log-midia.txt

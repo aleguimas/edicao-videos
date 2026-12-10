@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Música",
+    "startMs": 1100,
+    "endMs": 1240,
+    "timestampMs": 1170,
+    "confidence": null
+  },
+  {
+    "text": " Música",
+    "startMs": 2700,
+    "endMs": 2700,
+    "timestampMs": 2700,
+    "confidence": null
+  },
+  {
+    "text": " Música",
+    "startMs": 6500,
+    "endMs": 6500,
+    "timestampMs": 6500,
+    "confidence": null
+  },
+  {
+    "text": " Música",
+    "startMs": 17472,
+    "endMs": 17472,
+    "timestampMs": 17472,
+    "confidence": null
+  }
+]

@@ -1,0 +1,51 @@
+import { t } from "./trechos";
+
+// Janelas em que o painel do slide fica aberto (s do vídeo ORIGINAL, como na transcrição).
+// A câmera (planos.ts) lê esta lista para mandar o Guimas para a esquerda enquanto o painel está aberto.
+export const J = {
+  abismo1: [712, 729],
+  abismo2: [789.5, 801.5],
+  abismo3: [913.5, 938],
+  paciencia1: [1055.5, 1075],
+  paciencia2: [1207.5, 1222],
+  paciencia3: [1266, 1284],
+  custo: [1299.5, 1321],
+  memoria1: [1480, 1500],
+  memoria2: [1534, 1547],
+  memoria3: [1558.5, 1572],
+  memoria4: [1586, 1601],
+  lei1: [1650, 1667.5],
+  lei2: [1668.5, 1700],
+  lei3: [1709, 1733],
+  lei4: [1770.5, 1790],
+  pilares1: [1802, 1822],
+  pilares2: [1876.4, 1893],
+  pilares3: [1938.5, 1953],
+  pilares4: [1972.5, 1991],
+  pilares5: [2105, 2130],
+  chatbot1: [2154.5, 2185],
+  chatbot2: [2199, 2214],
+  gente: [2394, 2428],
+  bastao: [2465.5, 2489],
+  nava1: [2502.5, 2518],
+  nava2: [2529.5, 2545],
+  nava3: [2583, 2612],
+  classificacao: [2641, 2676],
+  ficha1: [2718, 2741],
+  ficha2: [2752, 2770],
+  whatsapp: [2813, 2824],
+  fases: [2862, 2884],
+  acao1: [2902, 2925],
+  acao2: [2958, 2969.5],
+  resultado1: [2970, 2996],
+  acao3: [3012, 3030],
+  resultado2: [3125.5, 3133.3],
+  playbook1: [3133.5, 3150],
+  playbook2: [3185.5, 3201],
+  playbook3: [3208.8, 3224],
+  playbook4: [3226.5, 3242],
+  simpli: [3252, 3278],
+} as const satisfies Record<string, readonly [number, number]>;
+
+// as mesmas janelas no tempo da palestra editada, para a câmera
+export const JANELAS_EDITADAS: [number, number][] = Object.values(J).map(([a, b]) => [t(a), t(b)]);

@@ -1,0 +1,289 @@
+[
+  {
+    "text": "Música",
+    "startMs": 580,
+    "endMs": 2000,
+    "timestampMs": 1290,
+    "confidence": null
+  },
+  {
+    "text": " Vixi,",
+    "startMs": 2700,
+    "endMs": 3520,
+    "timestampMs": 3110,
+    "confidence": null
+  },
+  {
+    "text": " só",
+    "startMs": 3740,
+    "endMs": 3880,
+    "timestampMs": 3810,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 3880,
+    "endMs": 4040,
+    "timestampMs": 3960,
+    "confidence": null
+  },
+  {
+    "text": " ouvir",
+    "startMs": 4040,
+    "endMs": 4500,
+    "timestampMs": 4270,
+    "confidence": null
+  },
+  {
+    "text": " falar",
+    "startMs": 4500,
+    "endMs": 4620,
+    "timestampMs": 4560,
+    "confidence": null
+  },
+  {
+    "text": " Dá",
+    "startMs": 5640,
+    "endMs": 5780,
+    "timestampMs": 5710,
+    "confidence": null
+  },
+  {
+    "text": " até",
+    "startMs": 5780,
+    "endMs": 5880,
+    "timestampMs": 5830,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 5880,
+    "endMs": 6040,
+    "timestampMs": 5960,
+    "confidence": null
+  },
+  {
+    "text": " arrepio,",
+    "startMs": 6040,
+    "endMs": 6640,
+    "timestampMs": 6340,
+    "confidence": null
+  },
+  {
+    "text": " cê",
+    "startMs": 6720,
+    "endMs": 6920,
+    "timestampMs": 6820,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 6920,
+    "endMs": 7080,
+    "timestampMs": 7000,
+    "confidence": null
+  },
+  {
+    "text": " louco",
+    "startMs": 7080,
+    "endMs": 7280,
+    "timestampMs": 7180,
+    "confidence": null
+  },
+  {
+    "text": " Tem",
+    "startMs": 7580,
+    "endMs": 7660,
+    "timestampMs": 7620,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 7660,
+    "endMs": 7800,
+    "timestampMs": 7730,
+    "confidence": null
+  },
+  {
+    "text": " olhar",
+    "startMs": 7800,
+    "endMs": 7980,
+    "timestampMs": 7890,
+    "confidence": null
+  },
+  {
+    "text": " pro",
+    "startMs": 7980,
+    "endMs": 8200,
+    "timestampMs": 8090,
+    "confidence": null
+  },
+  {
+    "text": " céu",
+    "startMs": 8200,
+    "endMs": 8480,
+    "timestampMs": 8340,
+    "confidence": null
+  },
+  {
+    "text": " direto",
+    "startMs": 8480,
+    "endMs": 8860,
+    "timestampMs": 8670,
+    "confidence": null
+  },
+  {
+    "text": " aí,",
+    "startMs": 8860,
+    "endMs": 8880,
+    "timestampMs": 8870,
+    "confidence": null
+  },
+  {
+    "text": " entendeu",
+    "startMs": 9060,
+    "endMs": 9180,
+    "timestampMs": 9120,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 9180,
+    "endMs": 9260,
+    "timestampMs": 9220,
+    "confidence": null
+  },
+  {
+    "text": " cê",
+    "startMs": 9260,
+    "endMs": 9600,
+    "timestampMs": 9430,
+    "confidence": null
+  },
+  {
+    "text": " sabe",
+    "startMs": 9600,
+    "endMs": 9760,
+    "timestampMs": 9680,
+    "confidence": null
+  },
+  {
+    "text": " né",
+    "startMs": 9760,
+    "endMs": 9800,
+    "timestampMs": 9780,
+    "confidence": null
+  },
+  {
+    "text": " Roche",
+    "startMs": 9960,
+    "endMs": 10280,
+    "timestampMs": 10120,
+    "confidence": null
+  },
+  {
+    "text": " d",
+    "startMs": 10280,
+    "endMs": 10300,
+    "timestampMs": 10290,
+    "confidence": null
+  },
+  {
+    "text": "'álio,",
+    "startMs": 10300,
+    "endMs": 10460,
+    "timestampMs": 10380,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 10460,
+    "endMs": 10560,
+    "timestampMs": 10510,
+    "confidence": null
+  },
+  {
+    "text": " bagulho",
+    "startMs": 10560,
+    "endMs": 10680,
+    "timestampMs": 10620,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 10680,
+    "endMs": 10740,
+    "timestampMs": 10710,
+    "confidence": null
+  },
+  {
+    "text": " meio",
+    "startMs": 10740,
+    "endMs": 10960,
+    "timestampMs": 10850,
+    "confidence": null
+  },
+  {
+    "text": " embaçado",
+    "startMs": 10960,
+    "endMs": 11560,
+    "timestampMs": 11260,
+    "confidence": null
+  },
+  {
+    "text": " né",
+    "startMs": 11560,
+    "endMs": 11620,
+    "timestampMs": 11590,
+    "confidence": null
+  },
+  {
+    "text": " Mas",
+    "startMs": 12360,
+    "endMs": 12500,
+    "timestampMs": 12430,
+    "confidence": null
+  },
+  {
+    "text": " é",
+    "startMs": 12500,
+    "endMs": 12680,
+    "timestampMs": 12590,
+    "confidence": null
+  },
+  {
+    "text": " isso",
+    "startMs": 12680,
+    "endMs": 12840,
+    "timestampMs": 12760,
+    "confidence": null
+  },
+  {
+    "text": " aí",
+    "startMs": 12840,
+    "endMs": 13180,
+    "timestampMs": 13010,
+    "confidence": null
+  },
+  {
+    "text": " mesmo",
+    "startMs": 13180,
+    "endMs": 13360,
+    "timestampMs": 13270,
+    "confidence": null
+  },
+  {
+    "text": " né",
+    "startMs": 13360,
+    "endMs": 13580,
+    "timestampMs": 13470,
+    "confidence": null
+  },
+  {
+    "text": " mano",
+    "startMs": 13580,
+    "endMs": 13678,
+    "timestampMs": 13629,
+    "confidence": null
+  }
+]

@@ -1,7 +1,7 @@
 // Confere se a Ana fala em português em cada trecho: o Whisper diz a probabilidade de cada
 // trecho (blocos separados por pausa, como na legenda) ser português ou inglês.
 // Uso: node scripts/validar-sotaque.mjs <pasta-dos-mp3> <voz.json>
-// Modelo: MODELO_WHISPER (pasta com config.json e onnx/), padrão = cache do projeto da Revestir.
+// Modelo: MODELO_WHISPER (pasta com config.json e onnx/), padrão = cache da instalação única da raiz.
 import { AutoProcessor, env, Tensor, WhisperForConditionalGeneration } from "@huggingface/transformers";
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -9,7 +9,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 
 const [pasta, arqVoz] = process.argv.slice(2);
-const modelo = process.env.MODELO_WHISPER ?? path.resolve("../../../revestir/edicao/node_modules/@huggingface/transformers/.cache/whisper-large-v3-turbo_timestamped-v1");
+const modelo = process.env.MODELO_WHISPER ?? path.resolve("../../../node_modules/@huggingface/transformers/.cache/whisper-large-v3-turbo_timestamped-v1");
 env.allowRemoteModels = false;
 env.localModelPath = path.dirname(modelo);
 const id = path.basename(modelo);

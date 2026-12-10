@@ -16,7 +16,7 @@ site inovahubjaboatao.org e o vídeo institucional "Transformando Jaboatão na P
    cp -R inovahub/src/marca <pasta>/src/
    cp -R inovahub/public/fontes inovahub/public/marca <pasta>/public/
    ```
-2. Importe de `./marca/...` (`Abertura`, `Encerramento`, `LegendaNome`, `FraseDestaque`,
+2. Importe de `./marca/...` (`Abertura`, `Encerramento`, `LegendaNome`, `LogoFixa`, `FraseDestaque`,
    `NumeroDestaque`, `TituloSecao`, `SeloMarca`, `Fundo`, `Faixa`, `LogoAnimada`, `COR`, `FONTE`, `FRASES`).
 3. Peças de lettering entram/saem sozinhas dentro da `<Sequence>` onde forem colocadas.
 4. Todas se adaptam ao formato (detectam 9:16 pela altura > largura e respeitam as áreas livres das redes).
@@ -44,6 +44,7 @@ revela, "hub" entra com mola, "Jaboatão" sobe. `semCidade` tira "Jaboatão"; `s
 
 ## Regras
 
+- **Logo do InovaHub SEMPRE no vídeo inteiro** (pedido do usuário, 01/12/2026): `<LogoFixa />` (símbolo + "inovahub") centralizada na parte de baixo do 9:16 (base a 200 px do fim; no 16:9, canto inferior direito), do primeiro quadro até o encerramento (que já tem a logo grande). Deixe os letterings acima de y ≈ 1530.
 - Verde sobre vídeo **sempre dentro de cartão escuro** (`rgba(13,17,23,0.82)` + blur); verde puro sobre
   parede clara some.
 - Frase em destaque: linha 1 branca, linha 2 verde, caixa alta, palavras entram uma a uma, faixa bandeira

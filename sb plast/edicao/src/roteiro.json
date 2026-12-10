@@ -1,0 +1,48 @@
+{
+  "_": "Trechos na ordem do vídeo. f = tour (IMG_0706) ou tr (treinamento, IMG_0708); a/b = segundos no original. scripts/ajustar-cortes.mjs encaixa cada corte no silêncio mais próximo e grava src/cortes.json.",
+  "blocos": [
+    { "id": "g1", "f": "tour", "a": 627.0, "b": 634.0, "texto": "Se você fosse continuar há 30 anos atrás com o mesmo processo, você não ia conseguir entregar o que entrega hoje." },
+    { "id": "g2", "f": "tr", "a": 285.6, "b": 291.4, "texto": "faz o passe lá na frente para vocês e vocês são os artilheiros que vão mandar a bola para dentro do gol." },
+    { "id": "vinheta", "tipo": "vinheta", "dur": 165 },
+
+    { "id": "f1a", "f": "tour", "a": 8.1, "b": 21.4, "texto": "essa fase aqui de extrusão, a gente tem as resinas de alta, baixa densidade, polipropileno, polietileno, e a gente transforma essas resinas em filme plano, filme flexível plano." },
+    { "id": "f1b", "f": "tour", "a": 22.0, "b": 32.4, "texto": "E aí entra ali aquelas bolinhas de plástico, elas são derretidas, sopradas, e sai o rolo já aqui pronto para utilizar." },
+    { "id": "f3a", "f": "tour", "a": 143.7, "b": 157.7, "texto": "Aqui nesse setor de impressão a gente vai pegar aquele rolo que saiu branco lá e a gente vai imprimir a arte que o cliente deseja no material. Nesse caso aqui é uma fralda." },
+    { "id": "f3b", "f": "tour", "a": 164.6, "b": 171.45, "texto": "E aí o resultado desse setor já é sair a bobinazinha ali impressa com a logomarca do cliente com as informações," },
+    { "id": "f4", "f": "tour", "a": 207.4, "b": 213.35, "texto": "Essa daqui a gente utiliza para serviços, é utilizada só tinta base d'água," },
+    { "id": "f5b", "f": "tour", "a": 291.2, "b": 300.5, "texto": "E aí ele vai entrar nessas máquinas aqui, que são cortes soldas. Então, elas cortam de acordo com o tamanho que o cliente precisa do saco ou da sacola." },
+    { "id": "f5c", "f": "tour", "a": 314.9, "b": 323.8, "texto": "E por último, o embalado vai para o nosso estoque ali de produto acabado, a expedição, para carregar o caminhão e seguir para o cliente." },
+    { "id": "f6a", "f": "tour", "a": 324.1, "b": 339.8, "texto": "aí eu te pergunto, quanto tempo a SB Plast tem? 33 anos. Como é que era no início? Ah, eu vou te mostrar. Aquela foto que estava na recepção lá, começou, era só aquela parte do estoque ali, ó. Era um lotezinho só ali." },
+    { "id": "f6b", "f": "tour", "a": 343.9, "b": 349.2, "texto": "a impressora que a gente usava daquela ali tinha um ventilador de casa, assim, pra secar a tinta." },
+    { "id": "f6c", "f": "tour", "a": 373.0, "b": 388.9, "texto": "Com essas máquinas automatizadas hoje em dia, a gente tem máquina ali até com robô também funcionando. Vou te mostrar ali. Que torna a produtividade assim, seis, oito vezes mais eficiente." },
+    { "id": "f8a", "f": "tour", "a": 452.6, "b": 461.6, "texto": "Então ele segue todo um padrão de embalagem, de boas práticas de fabricação, porque é produto para alimentos." },
+    { "id": "f8b", "f": "tour", "a": 462.3, "b": 468.6, "texto": "Então é utilizada uma tinta que não tem metais pesados, que são atóxicos." },
+    { "id": "f8c", "f": "tour", "a": 479.5, "b": 486.0, "texto": "Mas a qualidade que a gente aplica para o alimento vai para tudo. O mesmo padrão de produção." },
+    { "id": "f7", "f": "tour", "a": 542.4, "b": 556.6, "texto": "Aqui, ó, se você olhar, esse robô aqui já pegou automaticamente, ele já vaza duas ao mesmo tempo, a máquina continua funcionando e já sai essa sacola." },
+    { "id": "f9a", "f": "tour", "a": 604.0, "b": 606.95, "texto": "E a gente vem passando por uma renovação do parque industrial," },
+    { "id": "f9b", "f": "tour", "a": 638.2, "b": 648.8, "texto": "por exemplo, ali no telhado a gente instalou uma usina de energia elétrica. Solar, né? Solar. Então hoje a fábrica inteira funciona 100% com energia solar." },
+
+    { "id": "cartela", "tipo": "cartela", "dur": 120 },
+
+    { "id": "s1a", "f": "tr", "a": 89.2, "b": 92.95, "texto": "primeiro a gente tem que agradecer de estar começando esse projeto aqui com vocês." },
+    { "id": "s1b", "f": "tr", "a": 93.9, "b": 101.9, "texto": "E a ideia da Simplí, desde o início, é simplificar o dia a dia de vocês." },
+    { "id": "s1c", "f": "tr", "a": 110.8, "b": 114.4, "texto": "o vendedor tem que estar se preocupando em vender." },
+    { "id": "s2a", "f": "tr", "a": 164.2, "b": 170.7, "texto": "a gente vai colocar a IA, que vai fazer o primeiro atendimento para entender quem é que faz sentido," },
+    { "id": "s2b", "f": "tr", "a": 189.4, "b": 199.5, "texto": "para que vocês não percam tempo, né? A gente vai ter uma IA que vai fazer todo esse filtro nesse atendimento e depois vai cair para vocês," },
+    { "id": "s3a", "f": "tr", "a": 233.3, "b": 251.2, "texto": "Por exemplo, quando o Arnaldo, meu amigo Arnaldo, vai para a rua e ele vai vender, fazendo analogia para o futebol. Então ele é o zagueiro, é o meio de campo, toca para a lateral, cruza, cabeceia... Faz tudo, tudinho, né?" },
+    { "id": "s3b", "f": "tr", "a": 291.6, "b": 296.0, "texto": "É basicamente isso para vocês entenderem o que é uma IA que faz esse primeiro atendimento." },
+    { "id": "s5a", "f": "tr", "a": 435.6, "b": 439.0, "texto": "A gente tem home center de material de construção." },
+    { "id": "s5b", "f": "tr", "a": 477.0, "b": 495.4, "texto": "E a gente fez um trabalho agora esse mês passado, que nós pegamos 388 clientes que estavam em mudança de fase e não compraram com a empresa. Aí o que o vendedor fez? Ligou. Desses 388, 71 compraram." },
+    { "id": "s6a", "f": "tr", "a": 804.2, "b": 819.9, "texto": "Então digamos que em cinco atendimentos aqui, você vai ter uma pessoa sendo repassada para você. Ela vai aparecer automaticamente aqui, nesse segundo card, que é o Aguardando Humano. Ou seja, quando ela já qualificou a pessoa e vai repassar para um vendedor." },
+    { "id": "s6b", "f": "tr", "a": 823.3, "b": 834.5, "texto": "Ou pode ser também que as pessoas não queiram ser atendidas por IA. Vai ter gente que não gosta de ser atendida por robô, é normal. Então a pessoa pode dizer, eu quero falar com o humano. E ela vai automaticamente repassar pra você também," },
+    { "id": "s7a", "f": "tr", "a": 2171.2, "b": 2178.5, "texto": "Mas eu tenho aqui 78 orçamentos com mais de 800 mil em valor," },
+    { "id": "s7b", "f": "tr", "a": 2210.6, "b": 2221.8, "texto": "Com um dia, dois dias, e a gente precisa definir quantos dias para poder configurar, um dia você vai receber o alerta no seu aplicativo." },
+    { "id": "s7c", "f": "tr", "a": 2236.6, "b": 2239.3, "texto": "Em outras palavras, liga para ele para fechar." },
+    { "id": "s7d", "f": "tr", "a": 2296.4, "b": 2308.5, "texto": "Por quê? Porque eu, mais uma vez, eu não espero o cliente vir ligar pra mim e falar, olha, aquele orçamento, não, eu já estou ligando, eu estou me antecipando, estou sendo proativo," },
+    { "id": "s8", "f": "tr", "a": 2505.0, "b": 2516.4, "texto": "E é um ponto importante. Eu até posso mandar para o cliente isso daqui, mas eu não mando. Eu mando para você. Por quê? Quem é o papel de fechar a venda? São vocês." },
+    { "id": "s9a", "f": "tr", "a": 4356.7, "b": 4363.5, "texto": "Ela não vai responder nenhuma informação inventada, tá? Isso é importante, fique claro. Ela não inventa nada," },
+    { "id": "s9b", "f": "tr", "a": 4366.2, "b": 4374.0, "texto": "Preço, porque como é um produto de vocês específico, preço é com vocês. Então, o orçamento, ela nunca vai dar em relação a valores." },
+
+    { "id": "fim", "tipo": "encerramento", "dur": 240 }
+  ]
+}

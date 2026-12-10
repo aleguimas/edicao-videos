@@ -1,0 +1,143 @@
+{
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "velocidade": "+4%",
+  "observacao": "Vídeo do módulo de Prospecção do Simplí CRM (YouTube, 16:9), apresentado pela Ana. Plano em ../../../simpli-crm/prospecção/plano-video-prospeccao.md. Base: manual https://claude.ai/artifact/V99MLLM9KTu24goy31gUcT. Caso fictício: Loja Modelo (lojamodelo.com.br) e o Marcos, o mesmo do vídeo do CRM. Ids com o prefixo do capítulo. Nunca deixar frase curta isolada; rodar scripts/validar-sotaque.mjs e ouvir as palavras de grafias.",
+  "falas": [
+    {
+      "id": "abertura-1",
+      "texto": "Todo dia, gente interessada entra no site da sua empresa, olha os produtos, lê sobre os serviços e vai embora sem deixar nem um nome. E quando alguém preenche o formulário de contato, o e-mail cai numa caixa que ninguém olha a tempo."
+    },
+    {
+      "id": "abertura-2",
+      "texto": "Eu sou a Ana, a Assistente de IA da Simplí, e hoje eu vou te mostrar o módulo de Prospecção do Simplí CRM, que transforma visitante do seu site em lead dentro do funil, com nome, WhatsApp e a origem certinha."
+    },
+    {
+      "id": "visao-1",
+      "texto": "A ideia é simples: você instala um script no site uma vez e, a partir daí, os póp-âps, os formulários que você cria aqui e até os formulários que o site já tem passam a mandar cada lead para o funil e a etapa que você escolher, já com uma tag de origem."
+    },
+    {
+      "id": "visao-2",
+      "texto": "A Prospecção fica no menu lateral e aparece para os perfis Admin e Gestor. Ela tem cinco abas: Métricas, ésse-dê-érre, Póp-âps, Formulários e Sites. Sites é a última da lista, mas é por ela que tudo começa."
+    },
+    {
+      "id": "visao-3",
+      "texto": "Para acompanhar, vamos usar a Loja Modelo, uma loja de materiais de construção, e o Marcos, que está procurando ideias para reformar o banheiro e acabou de chegar ao site da loja."
+    },
+    {
+      "id": "cap1-1",
+      "texto": "Na aba Sites, clica em Novo site, dá um nome, como Site da Loja Modelo, e informa os domínios permitidos, separados por vírgula. É essa lista que garante que o script só funcione no seu site, então não deixe em branco."
+    },
+    {
+      "id": "cap1-2",
+      "texto": "Ao salvar, abre a janela Instalar no site, com uma linha de código pronta para copiar. Se você mexe no código do site, cola essa linha dentro do head, em todas as páginas."
+    },
+    {
+      "id": "cap1-3",
+      "texto": "Se o site usa o Google Tag Manager, a própria janela mostra o passo a passo: uma tag nova de HTML personalizado, o acionador em todas as páginas, e no final é só publicar o contêiner, porque sem publicar ele não vale no site."
+    },
+    {
+      "id": "cap1-4",
+      "texto": "Cada site tem a sua chave e os seus botões: instalar de novo, pausar, editar e excluir. Com o site pausado, nenhum póp-âp dele aparece."
+    },
+    {
+      "id": "cap2-1",
+      "texto": "Agora vem a parte de criar. Na aba Póp-âps, escolhe o site e clica em Novo póp-âp. O editor tem o formulário à esquerda e uma prévia ao vivo à direita, no computador e no celular, então você vê o resultado enquanto escreve."
+    },
+    {
+      "id": "cap2-2",
+      "texto": "Primeiro, um nome interno que só a sua equipe vê, e o modelo: imagem com formulário, só texto com formulário, ou uma barra discreta no rodapé da página."
+    },
+    {
+      "id": "cap2-3",
+      "texto": "No conteúdo vão o título, o texto, a imagem, o texto do botão, a mensagem de sucesso e as cores. A Loja Modelo escreveu: Vai reformar o banheiro? Receba o seu orçamento em vinte e quatro horas. E com imagem anexada, você ainda escolhe o ponto da foto que não pode ser cortado."
+    },
+    {
+      "id": "cap2-4",
+      "texto": "Depois, o que o botão faz. Ele pode só capturar o formulário, pode capturar e já abrir o WhatsApp da loja com uma mensagem pronta, usando o nome que a pessoa digitou, ou pode levar a pessoa para um grupo de WhatsApp. Aqui, a loja escolheu capturar e abrir o WhatsApp."
+    },
+    {
+      "id": "cap2-5",
+      "texto": "Nos campos do formulário, você escolhe o que pedir: nome, WhatsApp, e-mail, empresa ou um campo personalizado, e marca quais são obrigatórios. Uma dica importante é deixar o WhatsApp obrigatório, porque sem um telefone ou e-mail válido o envio não vira lead."
+    },
+    {
+      "id": "cap2-6",
+      "texto": "Nas regras de exibição, você decide quando o póp-âp aparece: depois de alguns segundos, quando a pessoa rola metade da página, ou quando ela está saindo do site."
+    },
+    {
+      "id": "cap2-7",
+      "texto": "Também decide em quais páginas ele aparece. A Loja Modelo colocou só nas páginas de banheiro e tirou as páginas de obrigado e de pagamento, para não atrapalhar quem já está comprando. E a frequência evita que o mesmo visitante veja o póp-âp toda hora."
+    },
+    {
+      "id": "cap2-8",
+      "texto": "Por último, o destino do lead: o funil, a etapa e a tag. A loja mandou para o funil de Vendas, na etapa Novo Lead, com a tag Póp-âp banheiro, para saber de onde veio cada cliente. Deixa marcado como ativo, salva, e pronto."
+    },
+    {
+      "id": "cap3-1",
+      "texto": "Antes de divulgar, vale testar. Abre qualquer página do site com o código de teste no fim do endereço, e todos os póp-âps ativos aparecem na hora, sem esperar gatilho, página ou frequência."
+    },
+    {
+      "id": "cap3-2",
+      "texto": "É exatamente isso que o Marcos vê no computador e no celular. Ele preenche o nome e o WhatsApp, toca no botão, e a conversa com a loja já abre no WhatsApp, com a mensagem pronta para ele mandar."
+    },
+    {
+      "id": "cap4-1",
+      "texto": "Se você quer um formulário dentro de uma página, e não um póp-âp, vai em Formulários, Criados por nós. É o mesmo editor, só que sem as regras de exibição. Depois de salvar, aparece o código do formulário, e você cola no ponto da página onde ele deve ficar."
+    },
+    {
+      "id": "cap4-2",
+      "texto": "E se o seu site já tem formulários, você não precisa refazer nenhum. Em Detectados no site, liga a detecção, e cada formulário com e-mail ou telefone aparece na lista com os nomes dos campos."
+    },
+    {
+      "id": "cap4-3",
+      "texto": "Em cada um, você escolhe o funil, a etapa e a tag, e marca capturar. O formulário do site continua enviando os dados para onde já enviava, e a cópia do lead entra no Simplí CRM."
+    },
+    {
+      "id": "cap5-1",
+      "texto": "E para onde vai o Marcos? Todo envio com telefone ou e-mail válido vira contato, com o tipo Lead e a tag de origem. Com funil escolhido, ele vira também um card no Cã-ban, na etapa certa, e o histórico do card mostra que o lead foi capturado pela Prospecção, por qual póp-âp e com qual tag."
+    },
+    {
+      "id": "cap5-2",
+      "texto": "O contato também é criado no Simplí Chat, para a equipe chamar sem cadastrar de novo. E se o Marcos preencher duas vezes, ele não duplica, porque o sistema encontra o contato pelo telefone e só completa os campos que estavam vazios."
+    },
+    {
+      "id": "cap6-1",
+      "texto": "Para saber se está funcionando, tem a aba Métricas. No topo, você escolhe o site e vê os visitantes e os leads do mês, com a comparação contra o mês anterior e a curva acumulada."
+    },
+    {
+      "id": "cap6-2",
+      "texto": "Com um site escolhido, você define a meta do mês, e o cartão passa a mostrar quanto já foi atingido e a projeção de fechamento no ritmo atual."
+    },
+    {
+      "id": "cap6-3",
+      "texto": "Logo abaixo está o desempenho dos póp-âps e formulários: impressões, envios, leads capturados e a conversão, além do gráfico por dia, dos leads por origem e de uma tabela para cada póp-âp e cada formulário detectado."
+    },
+    {
+      "id": "cap6-4",
+      "texto": "E se aparecer um aviso amarelo, é porque alguém enviou com telefone inválido e sem e-mail. Os dados ficam guardados, mas não entram no funil, e esse é mais um motivo para deixar o WhatsApp obrigatório."
+    },
+    {
+      "id": "cap7-1",
+      "texto": "E tem uma aba que eu gosto bastante, a ésse-dê-érre, que aparece para quem também tem o módulo Agente de IA. Ali você acompanha os leads que eu atendo: as conversas, os links de agenda que eu envio, as reuniões marcadas e a taxa de link para reunião."
+    },
+    {
+      "id": "cap7-2",
+      "texto": "Logo abaixo fica a tabela das reuniões agendadas, com a pessoa, a empresa, o WhatsApp, o link da reunião e a conversa, para o seu time chegar preparado."
+    },
+    {
+      "id": "fechamento-1",
+      "texto": "Recapitulando: o Marcos entrou no site, viu o póp-âp certo na página certa, deixou o WhatsApp e virou um card no funil de Vendas, com a origem marcada, enquanto a loja acompanhava tudo nas métricas."
+    },
+    {
+      "id": "fechamento-2",
+      "texto": "O seu site já recebe visitas todos os dias. Com a Prospecção do Simplí CRM, cada uma delas tem a chance de virar conversa. Quer ver isso funcionando no seu site? O link para falar com o nosso time está na descrição, e bora simplificar juntos!"
+    }
+  ],
+  "grafias": {
+    "póp-âp": "popup",
+    "Póp-âp": "Popup",
+    "póp-âps": "popups",
+    "Póp-âps": "Popups",
+    "Cã-ban": "Kanban",
+    "ésse-dê-érre": "SDR"
+  }
+}

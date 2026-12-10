@@ -1,0 +1,1393 @@
+[
+  {
+    "id": "01",
+    "arquivo": "corte01-antes-do-agente-a-gente",
+    "trechos": [
+      [
+        2321.05,
+        2330.6
+      ],
+      [
+        2362.35,
+        2377.6
+      ],
+      [
+        2383.75,
+        2407.7
+      ],
+      [
+        2414.6,
+        2418.2
+      ],
+      [
+        2421.2,
+        2426.2
+      ]
+    ],
+    "musica": [
+      "Scale The Wall - Everet Almond.mp3",
+      8
+    ],
+    "gancho": {
+      "topo": "ANTES DE QUALQUER",
+      "riscada": "AGENTE",
+      "destaque": "A GENTE",
+      "fim": "O SER HUMANO",
+      "emTopo": "antes de qualquer@2321",
+      "emRiscada": "agente existe@2322",
+      "emDestaque": "gente o ser@2327",
+      "emFim": "ser humano@2329"
+    },
+    "titulo": {
+      "etiqueta": "PESSOAS E IA",
+      "linha1": "ANTES DO AGENTE,",
+      "linha2": "A GENTE"
+    },
+    "palavras": [
+      [
+        "EU SOU",
+        "GESTOR DE PESSOAS",
+        "eu sou gestor@2368",
+        "gestor de pessoas@2368"
+      ],
+      [
+        "ANTES DE COLOCAR IA,",
+        "CONVERSA COM AS PESSOAS",
+        "antes de inclusive@2371",
+        "conversa com as@2375",
+        96,
+        110
+      ],
+      [
+        "PRECISO TRAZER",
+        "O TREINAMENTO",
+        "preciso trazer@2384",
+        "o treinamento@2384"
+      ],
+      [
+        "E ESQUECER",
+        "DAS PESSOAS?",
+        "e esquecer@2391",
+        "das pessoas@2393"
+      ],
+      [
+        "TREINAR",
+        "O TIME",
+        "precisa treinar@2396",
+        "o time@2397"
+      ],
+      [
+        "INOVAR",
+        "O PROCESSO",
+        "inovar o@2401",
+        "o processo@2402"
+      ],
+      [
+        "ENCANTAR",
+        "O CLIENTE",
+        "encantar o cliente por@2405",
+        "o cliente por@2406"
+      ],
+      [
+        "QUEM VAI ENCANTAR",
+        "É VOCÊ",
+        "quem vai encantar@2414",
+        "e voce@2417"
+      ],
+      [
+        "O BÁSICO BEM FEITO",
+        "ANTES DE QUALQUER IA",
+        "o basico@2422",
+        "antes de qualquer ia@2424",
+        110,
+        110
+      ]
+    ],
+    "punch": [
+      [
+        "agente existe@2322",
+        0.08
+      ],
+      [
+        "gente o ser@2327",
+        0.14
+      ],
+      [
+        "gestor de pessoas@2368",
+        0.08
+      ],
+      [
+        "e voce@2417",
+        0.1
+      ],
+      [
+        "antes de qualquer ia@2424",
+        0.1
+      ]
+    ],
+    "chamada": "SEU TIME FOI|TREINADO?",
+    "capa": {
+      "etiqueta": "PESSOAS E IA",
+      "topo": "ANTES DE QUALQUER",
+      "riscada": "AGENTE",
+      "destaque": "A GENTE",
+      "fim": "O SER HUMANO",
+      "foto": 2042.14,
+      "foco": {
+        "x": 1019,
+        "y": 313,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "02",
+    "arquivo": "corte02-rasgou-o-seu-dinheiro",
+    "trechos": [
+      [
+        698.0,
+        706.3
+      ],
+      [
+        662.2,
+        697.95
+      ],
+      [
+        706.3,
+        712.1
+      ]
+    ],
+    "musica": [
+      "Ruff Money - The Grey Room _ Clark Sims.mp3",
+      6
+    ],
+    "gancho": {
+      "topo": "TROUXE O CLIENTE E NÃO ATENDEU?",
+      "riscada": "INVESTIU",
+      "destaque": "RASGOU",
+      "fim": "O SEU DINHEIRO",
+      "emTopo": "trouxe o cliente@698",
+      "emRiscada": "o que voce fez@701",
+      "emDestaque": "rasgou o seu@703",
+      "emFim": "o seu dinheiro@704"
+    },
+    "titulo": {
+      "etiqueta": "ATENDIMENTO",
+      "linha1": "NÃO ATENDEU?",
+      "linha2": "RASGOU DINHEIRO"
+    },
+    "palavras": [
+      [
+        "ATENDIMENTO",
+        "24 HORAS?",
+        "um atendimento aqui@663",
+        "24 horas@664"
+      ],
+      [
+        "E NO SÁBADO?",
+        "E NO DOMINGO?",
+        "e no sabado@667",
+        "e no domingo@668"
+      ],
+      [
+        "FORA DO",
+        "HORÁRIO COMERCIAL",
+        "fora do horario@676",
+        "horario comercial@676"
+      ],
+      [
+        "VOCÊ PERDE",
+        "A OPORTUNIDADE",
+        "voce perde@677",
+        "a oportunidade@678"
+      ],
+      [
+        "ELE QUER FALAR",
+        "AGORA",
+        "ele quer falar@683",
+        "agora principalmente@684"
+      ],
+      [
+        "GASTOU DINHEIRO",
+        "COM TRÁFEGO PAGO",
+        "voce gastou@687",
+        "com trafego pago pegou@688"
+      ],
+      [
+        "VERBA DE",
+        "R$ 1.500",
+        "aquela verba@690",
+        "mil mil e@691"
+      ],
+      [
+        "",
+        "FATO.",
+        "fato nao atendi@706",
+        "fato nao atendi@706"
+      ],
+      [
+        "NÃO ATENDI E",
+        "NÃO LEVEI INFORMAÇÃO",
+        "nao atendi@709",
+        "nao levei@710",
+        110,
+        100
+      ]
+    ],
+    "punch": [
+      [
+        "rasgou o seu@703",
+        0.14
+      ],
+      [
+        "24 horas@664",
+        0.06
+      ],
+      [
+        "e no domingo@668",
+        0.06
+      ],
+      [
+        "agora principalmente@684",
+        0.08
+      ],
+      [
+        "fato nao atendi@706",
+        0.1
+      ]
+    ],
+    "chamada": "ATENDE FORA|DO HORÁRIO?",
+    "capa": {
+      "etiqueta": "ATENDIMENTO",
+      "topo": "TROUXE O CLIENTE E NÃO ATENDEU?",
+      "riscada": "INVESTIU",
+      "destaque": "RASGOU",
+      "fim": "O SEU DINHEIRO",
+      "foto": 341.36,
+      "foco": {
+        "x": 1037,
+        "y": 323,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "05",
+    "arquivo": "corte05-30-do-faturamento",
+    "trechos": [
+      [
+        1523.25,
+        1526.85
+      ],
+      [
+        1485.2,
+        1494.8
+      ],
+      [
+        1498.7,
+        1519.45
+      ],
+      [
+        1526.85,
+        1534.8
+      ]
+    ],
+    "musica": [
+      "Boogie Down - The Grey Room _ Golden Palms.mp3",
+      10
+    ],
+    "gancho": {
+      "topo": "30% DO FATURAMENTO",
+      "riscada": "NA EMPRESA",
+      "destaque": "CONCORRENTE",
+      "fim": "",
+      "emTopo": "30 % do faturamento@1523",
+      "emRiscada": "na mao da menina a@1524",
+      "emDestaque": "concorrente e ai@1526",
+      "emFim": "concorrente e ai@1526"
+    },
+    "titulo": {
+      "etiqueta": "MEMÓRIA ÚNICA",
+      "linha1": "A BASE NO",
+      "linha2": "WHATSAPP DELA"
+    },
+    "palavras": [
+      [
+        "O WHATSAPP",
+        "DO VENDEDOR",
+        "o whatsapp do vendedor@1488",
+        "do vendedor cada@1489"
+      ],
+      [
+        "CADA VENDEDOR",
+        "COM SEU HISTÓRICO",
+        "cada vendedor@1490",
+        "seu historico@1490"
+      ],
+      [
+        "NO CELULAR",
+        "DO VENDEDOR",
+        "no celular@1505",
+        "do vendedor e@1506"
+      ],
+      [
+        "E SE O VENDEDOR",
+        "SAIR?",
+        "e se o vendedor@1507",
+        "sair leva@1508"
+      ],
+      [
+        "",
+        "LEVA TUDO",
+        "leva tudo ja@1509",
+        "leva tudo ja@1509"
+      ],
+      [
+        "A FAMOSA",
+        "CARTEIRA DE CLIENTES",
+        "a famosa@1513",
+        "carteira de cliente@1514"
+      ],
+      [
+        "O FATURAMENTO",
+        "CAI",
+        "o faturamento cai@1517",
+        "cai ai@1518"
+      ],
+      [
+        "A BASE ESTÁ TODA",
+        "NO WHATSAPP DELA",
+        "a base esta@1529",
+        "no whatsapp dela@1529"
+      ],
+      [
+        "TEM QUE TOMAR",
+        "CUIDADO",
+        "tem que tomar@1532",
+        "cuidado com isso@1533"
+      ]
+    ],
+    "punch": [
+      [
+        "concorrente e ai@1526",
+        0.14
+      ],
+      [
+        "leva tudo ja@1509",
+        0.08
+      ],
+      [
+        "cai ai@1518",
+        0.08
+      ],
+      [
+        "no whatsapp dela@1529",
+        0.08
+      ]
+    ],
+    "chamada": "ONDE ESTÁ O|HISTÓRICO DOS CLIENTES?",
+    "capa": {
+      "etiqueta": "MEMÓRIA ÚNICA",
+      "topo": "A VENDEDORA SAIU E LEVOU",
+      "riscada": "A CARTEIRA",
+      "destaque": "30%",
+      "fim": "DO FATURAMENTO",
+      "foto": 1167.08,
+      "foco": {
+        "x": 1047,
+        "y": 339,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "06",
+    "arquivo": "corte06-a-ia-que-virou-amiga-da-noiva",
+    "trechos": [
+      [
+        1121.0,
+        1127.8
+      ],
+      [
+        1090.2,
+        1103.7
+      ],
+      [
+        1150.85,
+        1170.75
+      ],
+      [
+        1174.45,
+        1193.4
+      ]
+    ],
+    "musica": [
+      "Sugar - Anno Domini Beats.mp3",
+      6
+    ],
+    "gancho": {
+      "topo": "DIGITE 1, DIGITE 2… ISSO É",
+      "riscada": "IA",
+      "destaque": "BOT",
+      "fim": "",
+      "emTopo": "digite um pra@1120",
+      "emRiscada": "nao isso ai@1123",
+      "emDestaque": "bot certo@1124",
+      "emFim": "bot certo@1124"
+    },
+    "titulo": {
+      "etiqueta": "ATENDIMENTO COM IA",
+      "linha1": "A IA QUE VIROU",
+      "linha2": "AMIGA DA NOIVA"
+    },
+    "palavras": [
+      [
+        "CASA DE FESTA",
+        "PARA CASAMENTOS",
+        "casa de festa@1093",
+        "voltado para casamentos@1094"
+      ],
+      [
+        "SE É NOIVA,",
+        "É UM SONHO",
+        "se e noiva@1099",
+        "um sonho@1100"
+      ],
+      [
+        "SOFIA,",
+        "ASSISTENTE VIRTUAL",
+        "sofia assistente@1154",
+        "assistente virtual@1156"
+      ],
+      [
+        "A NOIVA VIROU",
+        "AMIGA DA SOFIA",
+        "a noiva virou@1161",
+        "amiga da sofia@1162"
+      ],
+      [
+        "POSSO IR AÍ",
+        "AMANHÃ?",
+        "eu posso ir@1164",
+        "amanha pode@1165"
+      ],
+      [
+        "DAS 8 ÀS 19.",
+        "ESTÁ NOS DADOS",
+        "das 8 as@1174",
+        "isso nos dados@1176"
+      ],
+      [
+        "TEM COMO",
+        "ESTACIONAR?",
+        "tem como estacionar@1180",
+        "estacionar sim@1180"
+      ],
+      [
+        "ESTACIONAMENTO",
+        "PARA 30 CARROS",
+        "um estacionamento@1182",
+        "30 carros@1183"
+      ],
+      [
+        "TE ESPERO",
+        "AMANHÃ",
+        "te espero@1190",
+        "amanha aqui e@1191"
+      ]
+    ],
+    "punch": [
+      [
+        "bot certo@1124",
+        0.12
+      ],
+      [
+        "um sonho@1100",
+        0.06
+      ],
+      [
+        "amiga da sofia@1162",
+        0.1
+      ],
+      [
+        "isso nos dados@1176",
+        0.08
+      ],
+      [
+        "amanha aqui e@1191",
+        0.08
+      ]
+    ],
+    "chamada": "SEU ATENDIMENTO ENCANTA|OU SÓ RESPONDE?",
+    "capa": {
+      "etiqueta": "ATENDIMENTO COM IA",
+      "topo": "A IA QUE VIROU",
+      "riscada": "DIGITE 1",
+      "destaque": "AMIGA",
+      "fim": "DA NOIVA",
+      "foto": 840.05,
+      "foco": {
+        "x": 972,
+        "y": 299,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "07",
+    "arquivo": "corte07-o-cafe-descafeinado",
+    "trechos": [
+      [
+        2787.0,
+        2791.6
+      ],
+      [
+        2750.0,
+        2783.4
+      ],
+      [
+        2795.5,
+        2804.2
+      ]
+    ],
+    "musica": [
+      "Invisible - Anno Domini Beats.mp3",
+      8
+    ],
+    "gancho": {
+      "topo": "VOCÊ QUER UM CAFEZINHO?",
+      "riscada": "CAFÉ",
+      "destaque": "DESCAFEINADO",
+      "fim": "",
+      "emTopo": "voce quer um@2786",
+      "emRiscada": "so que o cafezinho@2788",
+      "emDestaque": "descafeinado ne@2789",
+      "emFim": "descafeinado ne@2789"
+    },
+    "titulo": {
+      "etiqueta": "A FICHA DO CLIENTE",
+      "linha1": "O CAFÉ",
+      "linha2": "DESCAFEINADO"
+    },
+    "palavras": [
+      [
+        "TEMPO DE",
+        "RECORRÊNCIA",
+        "qual e o tempo@2749",
+        "recorrencia o ritmo@2750"
+      ],
+      [
+        "VOLTA A CADA",
+        "35 DIAS",
+        "volta a cada@2753",
+        "35 dias@2754"
+      ],
+      [
+        "O BARBEIRO,",
+        "O SERVIÇO",
+        "quem e o barbeiro@2758",
+        "quem e o servico@2759"
+      ],
+      [
+        "",
+        "A BEBIDA",
+        "a bebida que@2761",
+        "a bebida que@2761"
+      ],
+      [
+        "TUDO ISSO ESTÁ",
+        "NA BASE DE DADOS",
+        "tudo isso esta@2765",
+        "base de dados do sistema@2766"
+      ],
+      [
+        "ENTREGO NA MÃO",
+        "DO BARBEIRO",
+        "e entrego na mao@2769",
+        "do barbeiro que@2770"
+      ],
+      [
+        "COSTUMA TOMAR",
+        "UM CAFÉ",
+        "costuma tomar@2776",
+        "um cafe agora@2777"
+      ],
+      [
+        "COMO ASSIM?",
+        "O CARA LEMBROU",
+        "como assim@2797",
+        "o cara lembrou@2799"
+      ],
+      [
+        "",
+        "O SISTEMA AJUDANDO",
+        "olha o sistema@2801",
+        "olha o sistema@2801"
+      ]
+    ],
+    "punch": [
+      [
+        "descafeinado ne@2789",
+        0.14
+      ],
+      [
+        "35 dias@2754",
+        0.06
+      ],
+      [
+        "um cafe agora@2777",
+        0.08
+      ],
+      [
+        "o cara lembrou@2799",
+        0.1
+      ]
+    ],
+    "chamada": "SEU TIME LEMBRA DO|QUE O CLIENTE GOSTA?",
+    "capa": {
+      "etiqueta": "A FICHA DO CLIENTE",
+      "topo": "O CLIENTE TOMA",
+      "riscada": "CAFÉ",
+      "destaque": "DESCAFEINADO",
+      "fim": "E O CARA LEMBROU",
+      "foto": 2465.89,
+      "foco": {
+        "x": 894,
+        "y": 317,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "08",
+    "arquivo": "corte08-humanos-robotizados",
+    "trechos": [
+      [
+        2253.4,
+        2259.9
+      ],
+      [
+        2245.0,
+        2253.4
+      ],
+      [
+        2259.9,
+        2301.55
+      ]
+    ],
+    "musica": [
+      "Claim To Fame - The Grey Room _ Clark Sims.mp3",
+      70
+    ],
+    "gancho": {
+      "topo": "NÓS TEMOS",
+      "riscada": "HUMANOS",
+      "destaque": "ROBOTIZADOS",
+      "fim": "DENTRO DAS EMPRESAS",
+      "emTopo": "nos temos humanos@2252",
+      "emRiscada": "humanos robotizados@2254",
+      "emDestaque": "robotizados dentro@2255",
+      "emFim": "dentro das empresas@2256"
+    },
+    "titulo": {
+      "etiqueta": "PESSOAS E IA",
+      "linha1": "HUMANOS",
+      "linha2": "ROBOTIZADOS"
+    },
+    "palavras": [
+      [
+        "UMA PESSOA FAZENDO",
+        "TRABALHO DE ROBÔ?",
+        "uma pessoa para fazer@2245",
+        "trabalho de robo@2247"
+      ],
+      [
+        "O GRANDE",
+        "PROBLEMA DO MERCADO",
+        "o grande problema@2250",
+        "problema hoje no mercado@2251"
+      ],
+      [
+        "MUDOU O PROCESSO,",
+        "ELE SE PERDE",
+        "mudar o processo@2260",
+        "ele se perde@2261"
+      ],
+      [
+        "",
+        "SEMPRE A MESMA COISA",
+        "sempre a mesma coisa@2267",
+        "sempre a mesma coisa@2267"
+      ],
+      [
+        "E O SER HUMANO",
+        "PRA PENSAR",
+        "e bota o ser humano@2278",
+        "e pensar e tudo@2282"
+      ],
+      [
+        "",
+        "É VENDER?",
+        "e vender e fechar@2290",
+        "e vender e fechar@2290"
+      ],
+      [
+        "",
+        "É FECHAR O CONTRATO?",
+        "e fechar o contrato@2291",
+        "e fechar o contrato@2291"
+      ],
+      [
+        "RESOLVER UM",
+        "PROBLEMA MAIOR?",
+        "resolver um problema@2294",
+        "um pouquinho maior@2295"
+      ]
+    ],
+    "punch": [
+      [
+        "robotizados dentro@2255",
+        0.14
+      ],
+      [
+        "trabalho de robo@2247",
+        0.08
+      ],
+      [
+        "ele se perde@2261",
+        0.08
+      ],
+      [
+        "e pensar e tudo@2282",
+        0.1
+      ],
+      [
+        "um pouquinho maior@2295",
+        0.06
+      ]
+    ],
+    "chamada": "QUEM FAZ TRABALHO DE|ROBÔ NA SUA EMPRESA?",
+    "capa": {
+      "etiqueta": "PESSOAS E IA",
+      "topo": "NÓS TEMOS",
+      "riscada": "HUMANOS",
+      "destaque": "ROBOTIZADOS",
+      "fim": "DENTRO DAS EMPRESAS",
+      "foto": 1943.56,
+      "foco": {
+        "x": 1155,
+        "y": 328,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "09",
+    "arquivo": "corte09-como-saber-se-e-ia-de-verdade",
+    "trechos": [
+      [
+        2171.9,
+        2208.6
+      ]
+    ],
+    "musica": [
+      "Scale The Wall - Everet Almond.mp3",
+      80
+    ],
+    "gancho": {
+      "topo": "QUER TESTAR SE É",
+      "riscada": "CHATBOT",
+      "destaque": "IA",
+      "fim": "DE VERDADE?",
+      "emTopo": "quer testar@2170",
+      "emRiscada": "se realmente e com@2171",
+      "emDestaque": "com ia faz@2172",
+      "emFim": "ia faz uma@2172"
+    },
+    "titulo": {
+      "etiqueta": "CHATBOT × AGENTE",
+      "linha1": "É IA",
+      "linha2": "DE VERDADE?"
+    },
+    "palavras": [
+      [
+        "FAZ UMA PERGUNTA",
+        "ALEATÓRIA",
+        "faz uma pergunta aleatoria@2173",
+        "aleatoria para@2174"
+      ],
+      [
+        "SE ELE",
+        "SE PERDER",
+        "se ele se perder@2179",
+        "se perder pode@2180"
+      ],
+      [
+        "NÃO É",
+        "INTELIGÊNCIA ARTIFICIAL",
+        "nao e inteligencia@2188",
+        "inteligencia artificial e@2188",
+        120,
+        96
+      ],
+      [
+        "É UM SIMPLES",
+        "CHATBOT",
+        "e um simples@2190",
+        "chatbot que@2191"
+      ],
+      [
+        "JÁ COM O",
+        "AGENTE DE IA",
+        "ja com a gente@2195",
+        "gente de a eu@2196"
+      ],
+      [
+        "CONECTO NA",
+        "SUA BASE DE DADOS",
+        "eu conecto@2197",
+        "sua base de dados@2198"
+      ],
+      [
+        "A INFORMAÇÃO",
+        "DO SEU CLIENTE",
+        "eu trago a informacao@2201",
+        "do seu cliente@2202"
+      ],
+      [
+        "A INFORMAÇÃO",
+        "QUE ELE QUER",
+        "eu trago a informacao que@2204",
+        "que ele quer@2205"
+      ]
+    ],
+    "punch": [
+      [
+        "chatbot que@2191",
+        0.12
+      ],
+      [
+        "se perder pode@2180",
+        0.08
+      ],
+      [
+        "gente de a eu@2196",
+        0.1
+      ]
+    ],
+    "chamada": "JÁ TESTOU O|SEU ATENDIMENTO?",
+    "capa": {
+      "etiqueta": "CHATBOT × AGENTE",
+      "topo": "COMO SABER SE É",
+      "riscada": "CHATBOT",
+      "destaque": "IA",
+      "fim": "DE VERDADE?",
+      "foto": 1868.31,
+      "foco": {
+        "x": 986,
+        "y": 303,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "11",
+    "arquivo": "corte11-crm-conhecendo-a-mocada",
+    "trechos": [
+      [
+        490.4,
+        492.6
+      ],
+      [
+        501.4,
+        511.0
+      ],
+      [
+        515.7,
+        521.9
+      ],
+      [
+        535.2,
+        557.8
+      ],
+      [
+        560.6,
+        571.3
+      ]
+    ],
+    "musica": [
+      "Ruff Money - The Grey Room _ Clark Sims.mp3",
+      90
+    ],
+    "gancho": {
+      "topo": "E O QUE É O",
+      "riscada": "CRM?",
+      "destaque": "CONHECENDO REALMENTE",
+      "fim": "A MOÇADA",
+      "emTopo": "e o que e o crm@489",
+      "emRiscada": "crm tirando@490",
+      "emDestaque": "conhecendo realmente a mocada grava@505",
+      "emFim": "mocada grava@507"
+    },
+    "titulo": {
+      "etiqueta": "O QUE É CRM",
+      "linha1": "CONHECENDO",
+      "linha2": "A MOÇADA"
+    },
+    "palavras": [
+      [
+        "DE QUANTO EM QUANTO",
+        "TEMPO ELE COMPRA",
+        "de quanto em quanto@517",
+        "tempo o meu@518",
+        100,
+        120
+      ],
+      [
+        "CABELO",
+        "GRANDE",
+        "um cabelo grande@534",
+        "grande e ela@535"
+      ],
+      [
+        "SHAMPOO,",
+        "CONDICIONADOR",
+        "shampoo condicionador@539",
+        "condicionador mascara@540"
+      ],
+      [
+        "VOLTA EM",
+        "30, 35 DIAS",
+        "daqui a uns 30@548",
+        "30 35 dias@549"
+      ],
+      [
+        "CLIENTE",
+        "RECORRENTE",
+        "minha cliente recorrente@554",
+        "recorrente@554"
+      ],
+      [
+        "NO TERCEIRO MÊS,",
+        "NÃO COMPRA",
+        "no terceiro mes@563",
+        "nao compra opa@564"
+      ],
+      [
+        "OPA!",
+        "ALERTA",
+        "opa alerta@565",
+        "alerta por que@566"
+      ],
+      [
+        "POR QUE ELA",
+        "NÃO COMPROU COMIGO?",
+        "por que a evelyn@567",
+        "nao comprou comigo@568",
+        110,
+        100
+      ]
+    ],
+    "punch": [
+      [
+        "mocada grava@507",
+        0.12
+      ],
+      [
+        "30 35 dias@549",
+        0.06
+      ],
+      [
+        "alerta por que@566",
+        0.14
+      ]
+    ],
+    "chamada": "QUANDO O SEU|CLIENTE VOLTA?",
+    "capa": {
+      "etiqueta": "O QUE É CRM",
+      "topo": "CRM É",
+      "riscada": "SISTEMA",
+      "destaque": "CONHECER",
+      "fim": "A MOÇADA",
+      "foto": 178.47,
+      "foco": {
+        "x": 931,
+        "y": 304,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "12",
+    "arquivo": "corte12-a-ia-faz-o-papel-do-sdr",
+    "trechos": [
+      [
+        1018.2,
+        1020.7
+      ],
+      [
+        988.2,
+        1016.7
+      ],
+      [
+        1020.7,
+        1040.0
+      ],
+      [
+        1045.0,
+        1050.6
+      ]
+    ],
+    "musica": [
+      "Boogie Down - The Grey Room _ Golden Palms.mp3",
+      100
+    ],
+    "gancho": {
+      "topo": "A IA FAZ O PAPEL DO",
+      "riscada": "VENDEDOR",
+      "destaque": "SDR",
+      "fim": "",
+      "emTopo": "entao a ia faz@1017",
+      "emRiscada": "o papel do sdr@1017",
+      "emDestaque": "sdr faz toda@1018",
+      "emFim": "sdr faz toda@1018"
+    },
+    "titulo": {
+      "etiqueta": "IA NAS VENDAS",
+      "linha1": "A IA FAZ",
+      "linha2": "O PAPEL DO SDR"
+    },
+    "palavras": [
+      [
+        "FÁBRICA DE PLÁSTICOS",
+        "DE JABOATÃO",
+        "fabrica de plasticos@989",
+        "de jaboatao@991",
+        100,
+        130
+      ],
+      [
+        "VALIDA SE O CLIENTE",
+        "FAZ SENTIDO",
+        "de validacao se@998",
+        "faz sentido para@1001"
+      ],
+      [
+        "MÍNIMO DE",
+        "10 MIL SACOLAS",
+        "minimo 10@1006",
+        "10 mil sacolas@1007"
+      ],
+      [
+        "POR QUE PERDER",
+        "TEMPO?",
+        "por que eu vou perder@1011",
+        "tempo levando@1012"
+      ],
+      [
+        "O CLIENTE FOI",
+        "VALIDADO",
+        "o cliente foi validado@1023",
+        "validado o que@1024"
+      ],
+      [
+        "TRANSFIRO PARA",
+        "O VENDEDOR",
+        "te transferir agora@1027",
+        "com o vendedor nosso@1029"
+      ],
+      [
+        "O HUMANO PRECISA",
+        "ENTRAR NO PROCESSO",
+        "o humano precisa entrar@1034",
+        "entrar no processo@1035",
+        110,
+        110
+      ],
+      [
+        "ENTREGO TODA",
+        "A INFORMAÇÃO",
+        "eu entrego toda@1036",
+        "a informacao cliente@1037"
+      ],
+      [
+        "TOMA,",
+        "FAZ O GOL",
+        "toma faz o gol@1047",
+        "faz o gol@1047"
+      ]
+    ],
+    "punch": [
+      [
+        "sdr faz toda@1018",
+        0.14
+      ],
+      [
+        "validado o que@1024",
+        0.06
+      ],
+      [
+        "entrar no processo@1035",
+        0.08
+      ],
+      [
+        "faz o gol@1047",
+        0.14
+      ]
+    ],
+    "chamada": "SEU VENDEDOR RECEBE|O HISTÓRICO?",
+    "capa": {
+      "etiqueta": "IA NAS VENDAS",
+      "topo": "A IA FAZ O PAPEL DO",
+      "riscada": "VENDEDOR",
+      "destaque": "SDR",
+      "fim": "E O VENDEDOR FAZ O GOL",
+      "foto": 697.31,
+      "foco": {
+        "x": 1065,
+        "y": 319,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "13",
+    "arquivo": "corte13-ia-boa-lembra-do-cliente",
+    "trechos": [
+      [
+        3299.1,
+        3334.2
+      ]
+    ],
+    "musica": [
+      "Sugar - Anno Domini Beats.mp3",
+      70
+    ],
+    "gancho": {
+      "topo": "IA BOA NÃO É A QUE",
+      "riscada": "RESPONDE RÁPIDO",
+      "destaque": "LEMBRA",
+      "fim": "DO CLIENTE",
+      "emTopo": "e a boa nao e@3298",
+      "emRiscada": "responde mais rapido@3300",
+      "emDestaque": "fato a ia@3302",
+      "emFim": "a ia ela ate@3303"
+    },
+    "titulo": {
+      "etiqueta": "IA NO ATENDIMENTO",
+      "linha1": "IA BOA",
+      "linha2": "LEMBRA DO CLIENTE"
+    },
+    "palavras": [
+      [
+        "RESPONDE EM",
+        "18, 20 SEGUNDOS",
+        "ate responde em@3304",
+        "18 20 segundos@3305"
+      ],
+      [
+        "600 ATENDIMENTOS",
+        "POR DIA",
+        "600 atendimentos@3308",
+        "por dia se@3309"
+      ],
+      [
+        "50 AO",
+        "MESMO TEMPO",
+        "50 ao mesmo@3312",
+        "mesmo tempo ela@3312"
+      ],
+      [
+        "NÃO É A QUE",
+        "ATENDE RÁPIDO",
+        "nao e que atende@3316",
+        "atende rapido e@3316"
+      ],
+      [
+        "É A QUE",
+        "LEMBRA DO CLIENTE",
+        "e a que lembra@3318",
+        "lembra do cliente que@3319"
+      ],
+      [
+        "QUE TEM UM",
+        "CONTEXTO",
+        "que tem um contexto@3320",
+        "contexto certo@3321"
+      ],
+      [
+        "NÃO PERGUNTA DE NOVO:",
+        "QUAL É O SEU NOME?",
+        "que nao pergunta@3322",
+        "qual e o seu nome@3323",
+        96,
+        110
+      ],
+      [
+        "JUNTO COM A FERRAMENTA,",
+        "ENCANTA O CLIENTE",
+        "junto com a ferramenta@3329",
+        "encanta o cliente obrigado@3330",
+        90,
+        120
+      ]
+    ],
+    "punch": [
+      [
+        "fato a ia@3302",
+        0.12
+      ],
+      [
+        "lembra do cliente que@3319",
+        0.14
+      ],
+      [
+        "qual e o seu nome@3323",
+        0.08
+      ],
+      [
+        "encanta o cliente obrigado@3330",
+        0.1
+      ]
+    ],
+    "chamada": "A SUA IA LEMBRA|DO SEU CLIENTE?",
+    "capa": {
+      "etiqueta": "IA NO ATENDIMENTO",
+      "topo": "IA BOA NÃO É A QUE",
+      "riscada": "RESPONDE RÁPIDO",
+      "destaque": "LEMBRA",
+      "fim": "DO CLIENTE",
+      "foto": 3006.27,
+      "foco": {
+        "x": 950,
+        "y": 330,
+        "zoom": 2.2
+      }
+    }
+  },
+  {
+    "id": "14",
+    "arquivo": "corte14-a-nova-lei-do-sac",
+    "trechos": [
+      [
+        1649.2,
+        1651.95
+      ],
+      [
+        1657.4,
+        1661.8
+      ],
+      [
+        1700.3,
+        1740.6
+      ],
+      [
+        1778.1,
+        1783.6
+      ]
+    ],
+    "musica": [
+      "Invisible - Anno Domini Beats.mp3",
+      75
+    ],
+    "gancho": {
+      "topo": "A NOVA LEI DO SAC",
+      "riscada": "VAI ENTRAR",
+      "destaque": "JÁ ENTROU",
+      "fim": "EM VIGOR",
+      "emTopo": "a nova lei do saque@1649",
+      "emRiscada": "foi assinada@1656",
+      "emDestaque": "entrou em vigor@1658",
+      "emFim": "em vigor em novembro@1659"
+    },
+    "titulo": {
+      "etiqueta": "ATENDIMENTO E LEI",
+      "linha1": "A NOVA",
+      "linha2": "LEI DO SAC"
+    },
+    "palavras": [
+      [
+        "O QUE A",
+        "NOVA LEI FALA?",
+        "e o que a nova@1699",
+        "nova lei fala@1701"
+      ],
+      [
+        "ATENDIMENTO",
+        "DAS 8 ÀS 19 HORAS",
+        "um atendimento das@1706",
+        "das 8 as 19@1709"
+      ],
+      [
+        "UM HUMANO",
+        "DISPONÍVEL",
+        "um humano disponivel@1715",
+        "disponivel para@1716"
+      ],
+      [
+        "ATENDIMENTO",
+        "EM ATÉ 20 SEGUNDOS",
+        "o atendimento em ate@1718",
+        "em ate 20@1719"
+      ],
+      [
+        "SEM DIGITE ISSO",
+        "PARA AQUILO",
+        "digite isso para aquilo digite@1724",
+        "para aquilo digite isso@1725"
+      ],
+      [
+        "INICIANDO",
+        "POR UM SETOR",
+        "esta iniciando@1731",
+        "por um setor@1732"
+      ],
+      [
+        "VAI PARA",
+        "OS DEMAIS",
+        "vai para os demais@1734",
+        "os demais muito@1735"
+      ],
+      [
+        "SE RESUME",
+        "EM UM NOME",
+        "se resume@1778",
+        "em um nome@1779"
+      ],
+      [
+        "",
+        "CRM",
+        "nome crm@1779",
+        "crm por mais@1780"
+      ]
+    ],
+    "punch": [
+      [
+        "entrou em vigor@1658",
+        0.1
+      ],
+      [
+        "em ate 20@1719",
+        0.1
+      ],
+      [
+        "crm por mais@1780",
+        0.16
+      ]
+    ],
+    "chamada": "SUA EMPRESA ESTÁ PRONTA|PARA A NOVA LEI?",
+    "capa": {
+      "etiqueta": "ATENDIMENTO E LEI",
+      "topo": "A NOVA LEI DO SAC",
+      "riscada": "DIGITE 1",
+      "destaque": "HUMANO",
+      "fim": "EM ATÉ 20 SEGUNDOS",
+      "foto": 1390.21,
+      "foco": {
+        "x": 1007,
+        "y": 323,
+        "zoom": 2.2
+      }
+    }
+  }
+]

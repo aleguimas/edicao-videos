@@ -1,0 +1,80 @@
+{
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "velocidade": "+4%",
+  "observacao": "Boas-vindas da Ana à Nava Barbearia (16:9): acesso, FAQ, Bot Piloto, Contatos e CRM. Base: guia de testes do Bot Piloto e da FAQ (claude.ai/artifact/5UWEXYHRVQtEtUn7f9TtoS).",
+  "falas": [
+    {
+      "id": "ab-1",
+      "texto": "Oi, pessoal da Nava Barbearia! Eu sou a Ana, a Assistente de IA da Simplí. Vou mostrar, bem rápido, o que vocês já têm no Simplí CRM e como testar a IA que vai atender os clientes da Nava."
+    },
+    {
+      "id": "ac-1",
+      "texto": "Para entrar, acesse este endereço, no computador ou no celular, com o seu e-mail e senha. Para os testes completos, use o login de gestor."
+    },
+    {
+      "id": "ac-2",
+      "texto": "Tudo fica no menu, à esquerda. Aqui em cima, ficam Contatos, Bóti piloto e CRM. E aqui embaixo, a FAQ, perto de Configurações."
+    },
+    {
+      "id": "cel-1",
+      "texto": "No celular, dá para deixar o Simplí CRM na tela inicial, como um aplicativo. No Android, abra o site no Chrome, toque nos três pontinhos e escolha Adicionar à tela inicial ou Instalar aplicativo."
+    },
+    {
+      "id": "cel-2",
+      "texto": "No iPhone, abra o site no Safari, toque em Compartilhar, o quadrado com a seta para cima, e depois em Adicionar à Tela de Início. Pronto: o ícone do CRM aparece na tela inicial."
+    },
+    {
+      "id": "faq-1",
+      "texto": "Comecem pela FAQ, no final do menu. É dela que a IA tira as respostas: serviços e valores, profissionais, horários, endereços e pagamento."
+    },
+    {
+      "id": "faq-2",
+      "texto": "No final de cada resposta, sempre aparece de onde veio a informação: da Trinks ou da Simplí."
+    },
+    {
+      "id": "faq-3",
+      "texto": "E atenção: se veio da Trinks, não editem aqui. A atualização semanal sobrescreve a FAQ e a alteração se perde, então corrijam direto na Trinks. O que veio da Simplí, o gestor pode editar aqui mesmo."
+    },
+    {
+      "id": "bot-1",
+      "texto": "Depois, entrem no Bóti piloto: uma conversa de teste com a IA da Nava. Nada do que acontece aqui chega aos clientes."
+    },
+    {
+      "id": "bot-2",
+      "texto": "Escrevam como se fossem um cliente no WhatsApp. Por exemplo: quanto custa o corte? E dá para mandar áudio também."
+    },
+    {
+      "id": "bot-3",
+      "texto": "Testem à vontade, com as perguntas que os clientes mais fazem no dia a dia. E, entre um teste e outro, usem a lixeira para começar do zero."
+    },
+    {
+      "id": "ct-1",
+      "texto": "Em Contatos, estão os mais de sete mil clientes da Nava, separados pelas unidades Conselheiro e Entre Amigos."
+    },
+    {
+      "id": "crm-1",
+      "texto": "No CRM, cada cliente ganha uma classificação automática pela frequência e pela última visita: novo, ativo, recorrente, VIP, em risco ou inativo."
+    },
+    {
+      "id": "crm-4",
+      "texto": "Para entender cada classificação, passem o mouse no ícone de informação do card. No VIP, por exemplo, aparece a regra. Esses critérios são personalizáveis pela Simplí e foram definidos a partir de um estudo da base atual da Nava."
+    },
+    {
+      "id": "crm-3",
+      "texto": "Abrindo um cliente, vocês veem o histórico completo: o ritmo de retorno, a linha do tempo, os atendimentos realizados e os serviços que ele costuma fazer."
+    },
+    {
+      "id": "crm-2",
+      "texto": "Os dados vêm da Trinks duas vezes por dia, e é assim que a IA vai reconhecer o cliente no WhatsApp."
+    },
+    {
+      "id": "fim-1",
+      "texto": "Agora é com vocês: testem à vontade e nos passem os ajustes necessários. Com eles, a IA da Nava vai para o WhatsApp. Bons testes!"
+    }
+  ],
+  "grafias": {
+    "Bóti": "Bot",
+    "piloto": "Piloto",
+    "card.": "card"
+  }
+}
