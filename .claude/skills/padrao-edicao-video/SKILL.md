@@ -24,8 +24,10 @@ Antes de escrever código Remotion, carregue a skill `remotion-best-practices`.
   imagem esticada. 16:9 a partir de origem vertical: fundo desfocado do próprio vídeo ou moldura.
 - Celular em pé costuma vir 1920x1080 **com rotação de 90°**: confira a rotação com `ffprobe` antes
   de decidir recorte.
-- Em 9:16, deixe livres as áreas da interface das redes (≈ 220 px no topo, ≈ 380 px na base, ≈ 140 px
-  à direita) para texto e rostos importantes.
+- Em 9:16, deixe livres as áreas da interface das redes para texto e rostos importantes: **130 px no
+  topo** (o título começa em ~140 px, como nos Reels aprovados), **380 px na base** (nada de selo,
+  legenda ou cartão abaixo de 1540 px: ali ficam perfil, legenda do post e música) e **140 px à
+  direita entre 960 e 1540 px** (coluna de curtir/comentar/compartilhar). A `checar-entrega` mede isso.
 
 ## 2. Voz e sentido da fala: preservar
 
@@ -35,6 +37,8 @@ Antes de escrever código Remotion, carregue a skill `remotion-best-practices`.
   pedaços de frases diferentes para criar uma frase que a pessoa não disse, nem corte um "não", uma
   ressalva ou um número que muda o significado.
 - Leia a transcrição do trecho antes e depois do corte e confirme que a ideia continua a mesma.
+- Bruto com roteiro e várias tomadas ("de novo", frases refeitas, gaguejos): rode a skill
+  `limpar-tomadas` antes de montar. Ela propõe os cortes para aprovar e entrega os trechos que ficam.
 - Legendas e frases em destaque reproduzem o que foi dito (pode resumir em palavras-chave, sem
   inventar afirmação).
 - Emendas com rampa curta de volume (2–3 frames) para não dar clique; não corte no meio de palavra.
@@ -79,6 +83,10 @@ Antes de escrever código Remotion, carregue a skill `remotion-best-practices`.
   ```
 
 ## 5. Checklist antes de mostrar ao usuário
+
+Rode a skill `checar-entrega` no MP4 final: ela mede os itens 1 e 3, acha quadro preto, imagem
+congelada, silêncio, final parado e texto em cima do rosto, e gera a folha de quadros para olhar.
+Não mostre ao usuário com FALHA; AVISO, confira na folha.
 
 1. Formato certo (`ffprobe`: 1080x1920 ou 1920x1080, 30 fps).
 2. Fala: sentido conferido na transcrição, sem corte no meio de palavra, sem clique nas emendas.
